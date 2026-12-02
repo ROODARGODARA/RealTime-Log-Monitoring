@@ -167,7 +167,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-## 👤 Author
+## 👤 Author.
 
 **Your Name**
 - GitHub: [@ROODARGODARA](https://github.com/YOUR_USERNAME)
